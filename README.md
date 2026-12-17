@@ -26,10 +26,13 @@ Other work: multimodal CLIP classifier (91.51% top-1 on UPMC Food-101), behaviou
 |---|---|
 | Languages | Python, C++, MATLAB |
 | Robotics | ROS 2, MoveIt 2, kinematics and dynamics, inverse kinematics, motion planning |
-| Perception & ML | PyTorch, OpenCV, YOLO, RF-DETR, Mask R-CNN, visual odometry, imitation learning, reinforcement learning, CLIP, SimCLR |
+| Perception & ML | PyTorch, OpenCV, YOLO, RF-DETR, oriented object detection (Rotated RTMDet, MMRotate, MMDetection), Mask R-CNN, object tracking, camera calibration and perspective transforms, visual odometry, imitation learning, reinforcement learning, CLIP, SimCLR |
+| Training & data | Synthetic data generation with Blender Python scripting, transfer learning, mixed-precision training, EMA, dataset curation and leak-free splits |
+| Edge deployment | NVIDIA Jetson Orin Nano, Intel N100 with hardware video decoding, ONNX, CUDA, on-device benchmarking |
+| Cameras & integration | IP cameras over RTSP and PoE, ffmpeg, GPIO, Modbus TCP, HTTP |
 | Control | PID, MPC, adaptive control (MRAC), Kalman filters |
 | Mechatronics | SolidWorks (CSWA), 3D printing, Arduino, sensor integration, haptics |
-| Tools | Linux, Git |
+| Tools | Linux, Git, Git LFS |
 
 ## Education
 
