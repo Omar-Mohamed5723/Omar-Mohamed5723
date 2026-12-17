@@ -36,8 +36,6 @@ My MSc thesis extended the Universal Manipulation Interface (UMI) with PapillArr
 | 🦾 [UMI + Tactile Sensing](https://github.com/Omar-Mohamed5723/UMI-with-Tactile-Sensors) | Visual-tactile data collection for robot imitation learning (ROS 2, Python, C++) | 12.43 ms mean sync error, 24 demos |
 | 👁️ [Stereo Visual Odometry](https://github.com/Omar-Mohamed5723/Visual-odometry) | SuperPoint + LightGlue features, stereo triangulation, PnP-RANSAC on KITTI | 0.75% RTE, 27.68 m ATE (seq. 00) |
 | ✋ [RGB-D Grasp Detection](https://github.com/Omar-Mohamed5723/Grasp-Detection) | Mask R-CNN instance segmentation + GG-CNN grasp-pose estimation | 47.44% TPR vs 10.30% baseline |
-| 📏 [Kinect v2 Depth Accuracy](https://github.com/Omar-Mohamed5723/Depth-Accuracy) | Camera calibration and depth-error correction across surface materials (MATLAB) | — |
-| 🤝 [Teleoperated Haptic Arm](https://github.com/Omar-Mohamed5723/Teleoperated-robotic-arm) | Undergraduate final-year project: master-slave arm with haptic feedback and tactile shape/hardness detection | Co-inventor, UTM IP disclosure "Low Cost Robotic Arm" |
 
 **Also:** multimodal CLIP classifier (91.51% top-1 on UPMC Food-101) · behavioural cloning vs DDPG on FetchReach · Levenberg–Marquardt IK solver for a 6-DOF arm · MRAC adaptive visual servoing
 
