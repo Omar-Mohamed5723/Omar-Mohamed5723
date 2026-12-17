@@ -2,7 +2,7 @@
 
 **Mechatronics Engineer | Robotics & AI Engineer** · Jeddah, Saudi Arabia
 
-Mechatronics engineer with an MSc in Robotics and AI from Queensland University of Technology, accredited by the Saudi Council of Engineers. Currently working in industrial R&D, where I led a vision-guided robotic arm system for a new industrial product through its software proof of concept (ROS 2, MoveIt 2, stereo vision, YOLO, with RF-DETR selected for the final system), and now develop a vision system for a company project.
+Mechatronics engineer with an MSc in Robotics and AI from Queensland University of Technology, accredited by the Saudi Council of Engineers. Currently working in industrial R&D, where I led a vision-guided robotic arm system for a new industrial product through its software proof of concept (ROS 2, MoveIt 2, stereo vision; object detection built first with YOLO, then with RF-DETR, which was kept for the final system), and now develop a vision system for a company project.
 
 ## Research
 
@@ -26,7 +26,7 @@ Other work: multimodal CLIP classifier (91.51% top-1 on UPMC Food-101), behaviou
 |---|---|
 | Languages | Python, C++, MATLAB |
 | Robotics | ROS 2, MoveIt 2, kinematics and dynamics, inverse kinematics, motion planning |
-| Perception & ML | PyTorch, OpenCV, YOLO, Mask R-CNN, visual odometry, imitation learning, reinforcement learning, CLIP, SimCLR |
+| Perception & ML | PyTorch, OpenCV, YOLO, RF-DETR, Mask R-CNN, visual odometry, imitation learning, reinforcement learning, CLIP, SimCLR |
 | Control | PID, MPC, adaptive control (MRAC), Kalman filters |
 | Mechatronics | SolidWorks (CSWA), 3D printing, Arduino, sensor integration, haptics |
 | Tools | Linux, Git |
