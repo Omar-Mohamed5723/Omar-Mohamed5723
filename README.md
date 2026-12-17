@@ -2,7 +2,7 @@
 
 **Mechatronics Engineer | Robotics & AI Engineer** · Jeddah, Saudi Arabia
 
-Mechatronics engineer with an MSc in Robotics and AI from Queensland University of Technology, accredited by the Saudi Council of Engineers. Currently in R&D at Wash Thru (Mechatronics Group), where I led a vision-guided robotic arm system for a new industrial product through its software proof of concept (ROS 2, MoveIt 2, stereo vision, YOLO), and now develop a vision system for a company project.
+Mechatronics engineer with an MSc in Robotics and AI from Queensland University of Technology, accredited by the Saudi Council of Engineers. Currently working in industrial R&D, where I led a vision-guided robotic arm system for a new industrial product through its software proof of concept (ROS 2, MoveIt 2, stereo vision, YOLO), and now develop a vision system for a company project.
 
 ## Research
 
