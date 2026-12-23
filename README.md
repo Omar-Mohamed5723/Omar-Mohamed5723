@@ -1,7 +1,7 @@
 # Omar Mohamed
 
 **Mechatronics Engineer | Robotics & AI Engineer** · Jeddah, Saudi Arabia
-
+[Portfolio website](https://omar-mohamed5723.github.io/?utm_source=github&utm_campaign=profile)
 Mechatronics engineer with an MSc in Robotics and AI from Queensland University of Technology, accredited by the Saudi Council of Engineers. Currently working in industrial R&D, where I led a vision-guided robotic arm system for a new industrial product through its software proof of concept (ROS 2, MoveIt 2, stereo vision; object detection built first with YOLO, then with RF-DETR, which was kept for the final system), and now develop a vision system for a company project.
 
 ## Research
@@ -42,5 +42,5 @@ Other work: multimodal CLIP classifier (91.51% top-1 on UPMC Food-101), behaviou
 ## Contact
 
 - LinkedIn: [linkedin.com/in/omar-mohamed-804b48201](https://www.linkedin.com/in/omar-mohamed-804b48201)
-- Portfolio: [omar-mohamed5723.github.io](https://Omar-Mohamed5723.github.io/)
+- [Portfolio website](https://omar-mohamed5723.github.io/?utm_source=github&utm_campaign=profile)
 - Email: omaralbadry7572@gmail.com
