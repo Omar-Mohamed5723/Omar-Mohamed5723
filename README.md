@@ -8,17 +8,17 @@ Mechatronics engineer with an MSc in Robotics and AI from Queensland University 
 
 **Visual-Tactile Integration for Robotic Imitation Learning** (MSc thesis, QUT Centre for Robotics, supervised by Prof. Niko Suenderhauf)
 
-Extended the Universal Manipulation Interface (UMI) with PapillArray tactile sensors so that manipulation policies can be learned from human demonstrations that include touch as well as vision. Built the ROS 2 data-acquisition nodes in Python and C++ and the synchronization architecture between the tactile and visual streams, reaching a 12.43 ms mean synchronization error across 24 recorded demonstrations.
+Extended the Universal Manipulation Interface (UMI) with PapillArray tactile sensors so that manipulation policies can be learned from human demonstrations that include touch as well as vision. Built the ROS 2 synchronization and data pipeline in Python, on top of Contactile's C++ sensor driver, reaching a 12.43 ms mean synchronization error across 24 recorded demonstrations.
 
 ## Selected projects
 
 | Project | Description | Result |
 |---|---|---|
 | [UMI + Tactile Sensing](https://github.com/Omar-Mohamed5723/UMI-with-Tactile-Sensors) | Visual-tactile data collection for robot imitation learning (ROS 2, Python, C++) | 12.43 ms mean sync error, 24 demonstrations |
-| [Stereo Visual Odometry](https://github.com/Omar-Mohamed5723/Visual-odometry) | SuperPoint + LightGlue features, stereo triangulation and PnP-RANSAC on KITTI | 0.75% RTE, 27.68 m ATE (sequence 00) |
+| [Stereo Visual Odometry](https://github.com/Omar-Mohamed5723/Visual-odometry) | SuperPoint + LightGlue features, stereo triangulation and PnP-RANSAC on KITTI | 1.83% average translational error over 10 sequences (3.15% over all 11, including the highway drive) |
 | [RGB-D Grasp Detection](https://github.com/Omar-Mohamed5723/Grasp-Detection) | Mask R-CNN instance segmentation with GG-CNN grasp-pose estimation | 47.44% TPR vs 10.30% baseline |
 
-Other work: multimodal CLIP classifier (91.51% top-1 on UPMC Food-101), behavioural cloning vs DDPG on FetchReach, Levenberg–Marquardt IK solver for a 6-DOF arm, and MRAC adaptive visual servoing.
+Other work: multimodal CLIP classifier (91.51% top-1 on UPMC Food-101), behavioural cloning vs DDPG on FetchReach, inverse kinematics for a 6-DOF arm in Robotics Toolbox for Python, and MRAC adaptive visual servoing.
 
 ## Technical skills
 
